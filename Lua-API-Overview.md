@@ -143,7 +143,7 @@ gui:image {
 
 ## Registry
 
-- `Recipe get_recipe()`
+- `Recipe get_recipe(Inventory crafting_inventory)`
 
 ## World
 
