@@ -8,7 +8,7 @@
     - [Inventory](#inventory)
     - [Crafting table](#crafting-table)
     - [Image](#image)
-- [C++ classes](#c-classes)
+- [C++ classes in Lua](#c-classes-in-lua)
   - [Registry](#registry)
   - [World](#world)
   - [Chunk](#chunk)
@@ -139,7 +139,7 @@ gui:image {
 }
 ```
 
-# C++ classes
+# C++ classes in Lua
 
 ## Registry
 
