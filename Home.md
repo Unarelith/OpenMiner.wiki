@@ -1,6 +1,6 @@
 Welcome to the OpenMiner wiki!
 
-- [Lua API Documentation](../Lua-API-Documentation)
+- [Lua API Documentation](Lua-API-Documentation)
 
 ### Short term plans
 
