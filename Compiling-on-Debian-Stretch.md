@@ -1,6 +1,6 @@
 I highly suggest to do this in a chroot or in a virtual machine, and not directly in your system.
 
-If you don't want to use a chroot or a virtual machine, please upgrade to a Linux distribution bundled with a GCC version greater than 7.0.
+If you don't want to use a chroot or a virtual machine, please upgrade to a Linux distribution bundled with a GCC version greater than 7.0
 
 # Installing GameKit dependencies
 
