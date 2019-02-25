@@ -6,13 +6,13 @@ Since OpenMiner uses C++17, I highly recommend to upgrade to a supported system:
 
 If you really want to use Debian Stretch (9.x), then I highly recommend to do this in a chroot or in a virtual machine, and **not directly in your system**.
 
-# Installing GameKit dependencies
+## Installing GameKit dependencies
 
 ```
 sudo apt install libglm-dev libtinyxml2-dev libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev
 ```
 
-# Compiling GameKit
+## Compiling GameKit
 
 ```
 git clone git://github.com/Quent42340/GameKit.git
@@ -21,7 +21,7 @@ cmake . && make -j8
 sudo make install
 ```
 
-# Installing OpenMiner dependencies
+## Installing OpenMiner dependencies
 
 **WARNING:** This will copy files in `/usr/include/` and could erase existing ones. These files won't be handled by package manager so be sure to keep track of them.
 
@@ -30,7 +30,7 @@ sudo apt install libsfml-dev liblua5.2-dev
 sudo cp /usr/include/lua5.2/* /usr/include/
 ```
 
-# Installing a C++17 compliant compiler
+## Installing a C++17 compliant compiler
 
 **WARNING:** This will upgrade `libstdc++6` to its latest version and enable `testing` repo, only do this if you're sure of what you're doing.
 
@@ -40,7 +40,7 @@ sudo apt update
 sudo apt install gcc-7 g++-7
 ```
 
-# Compiling OpenMiner
+## Compiling OpenMiner
 
 ```
 git clone git://github.com/Quent42340/OpenMiner.git
