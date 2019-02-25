@@ -1,6 +1,10 @@
-I highly suggest to do this in a chroot or in a virtual machine, and not directly in your system.
+Since OpenMiner uses C++17, I highly recommend to upgrade to a supported system:
+- ArchLinux
+- Debian Buster (10.x)
+- [Any Ubuntu verion from Trusty (14.04)](https://github.com/Quent42340/OpenMiner/blob/master/.travis.yml)
+- Any distrubution packaged with GCC 7.x / 8.x
 
-If you don't want to use a chroot or a virtual machine, please upgrade to a Linux distribution bundled with a GCC version greater than 7.0
+**WARNING:** If you really want to use Debian Stretch, then I highly suggest to do this in a chroot or in a virtual machine, and not directly in your system.
 
 # Installing GameKit dependencies
 
