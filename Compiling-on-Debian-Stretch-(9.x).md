@@ -1,3 +1,5 @@
+**Note:** This page is outdated due to C++14 migration.
+
 Since OpenMiner uses C++17, I highly recommend to upgrade to a supported system:
 - ArchLinux
 - Debian Buster (10.x)
