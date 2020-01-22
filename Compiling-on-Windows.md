@@ -74,7 +74,6 @@
 - Extract SFML zip
 - Move SFML folder to `C:\Libraries\SFML`
 
-
 # Build OpenMiner
 
 - Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
@@ -82,3 +81,24 @@
 - Go to the GameKit folder and run these commands:
     - `cmake .`
     - `cmake --build . --config Release`
+
+# Set environment variable PATH to find DLL files
+
+- Press Windows key and type "env", you should see something like "Edit environment variables", click on that
+- On the popup, select "Environment variables..."
+- Select "Path" and click "Edit..."
+- Add these paths to the variable:
+    - `C:\Libraries\glew\bin\Release\Win32`
+    - `C:\Libraries\SDL2\lib\x86`
+    - `C:\Libraries\SDL2_image\lib\x86`
+    - `C:\Libraries\SDL2_mixer\lib\x86`
+    - `C:\Libraries\SDL2_ttf\lib\x86`
+    - `C:\Libraries\SFML\bin`
+    - `C:\Libraries\tinyxml2\bin`
+- Press "Ok" on all the windows
+
+# Running OpenMiner
+
+- Copy `server/Release/openminer_server.exe` and `client/Release/openminer.exe` to the root of the project
+- Run `openminer_server.exe`
+- Run `openminer.exe`
