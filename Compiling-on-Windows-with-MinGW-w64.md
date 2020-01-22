@@ -20,7 +20,7 @@
 
 - You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0)
 - Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `SFML`, etc...)
-- You may need to delete `gamekit` folder and to do the steps described below to build it if you have issues related to GameKit
+- You may need to delete `gamekit` and/or `SFML` folder and do the build steps described below if you have issues related to them
 
 ## SDL2
 
@@ -44,7 +44,7 @@
 
 ## tinyxml2
 
-- Download tinyxml2 source [here](https://github.com/leethomason/tinyxml2/archive/7.1.0.zip) (you can check for updates [here](https://github.com/leethomason/tinyxml2/releases))
+- Download tinyxml2 source code [here](https://github.com/leethomason/tinyxml2/archive/7.1.0.zip) (you can check for updates [here](https://github.com/leethomason/tinyxml2/releases))
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
 - Run these commands:
     - `cmake . -G "MinGW Makefiles"`
@@ -64,7 +64,7 @@
 
 ## GameKit
 
-- Download the latest GameKit source [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
+- Download the latest GameKit source code [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
 - Run these commands:
     - `cmake . -G "MinGW Makefiles"`
@@ -73,19 +73,23 @@
 
 ## Lua
 
-- Download the latest Lua development libraries [here](https://jaist.dl.sourceforge.net/project/luabinaries/5.3.5/Windows%20Libraries/Static/lua-5.3.5_Win32_mingw6_lib.zip) (you can check for update [here](http://luabinaries.sourceforge.net/))
+- Download Lua development libraries [here](https://jaist.dl.sourceforge.net/project/luabinaries/5.3.5/Windows%20Libraries/Static/lua-5.3.5_Win32_mingw6_lib.zip) (you can check for update [here](http://luabinaries.sourceforge.net/))
 - Extract the file to `C:\Libraries\lua`
 - Move `liblua53.a` into a new folder named `lib`
 - The folder `C:\Libraries\lua` should contain `include` and `lib` folders
 
 ## SFML
 
-- Download the latest SFML development libraries for MinGW [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-windows-gcc-7.3.0-mingw-32-bit.zip) (you can check for update [here](https://github.com/SFML/SFML/releases))
-- Extract the file to `C:\Libraries\SFML` (the `SFML` folder should contain `bin`, `include` and `lib` folders)
+- Download SFML source code [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-sources.zip) (you can check for update [here](https://github.com/SFML/SFML/releases))
+- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
+- Run these commands:
+    - `cmake . -G "MinGW Makefiles"`
+    - `cmake --build . --config Release`
+    - `cmake --install . --config Release --prefix C:\Libraries\SFML`
 
 # Step 3: Compiling OpenMiner
 
-- Download the latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
+- Download the latest OpenMiner source code [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
 - Run these commands:
     - `cmake . -G "MinGW Makefiles"`
