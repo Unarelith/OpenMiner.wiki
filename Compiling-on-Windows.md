@@ -76,7 +76,7 @@
 
 # Build OpenMiner
 
-- Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
+- Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract OpenMiner zip
 - Go to the GameKit folder and run these commands:
     - `cmake .`
