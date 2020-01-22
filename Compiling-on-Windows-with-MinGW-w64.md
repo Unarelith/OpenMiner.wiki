@@ -76,7 +76,15 @@
 - Download the latest SFML development libraries for MinGW [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-windows-gcc-7.3.0-mingw-32-bit.zip) (you can check for update [here](https://github.com/SFML/SFML/releases))
 - Extract the file to `C:\Libraries\SFML` (the `SFML` folder should contain `bin`, `include` and `lib` folders)
 
-# Step 3: Setting PATH environment variable
+# Step 3: Compiling OpenMiner
+
+- Download the latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
+- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
+- Run these commands:
+    - `cmake . -G "MinGW Makefiles"`
+    - `cmake --build . --config Debug`
+
+# Step 4: Setting PATH environment variable
 
 - Go through "Control Panel" - "System" - "Advanced Settings" - "Env. Variables", edit the "PATH"
 - Add these paths to the variable:
@@ -87,12 +95,18 @@
     - `C:\Libraries\SDL2_ttf\i686-w64-mingw32\bin`
     - `C:\Libraries\SFML\bin`
     - `C:\Libraries\tinyxml2\bin`
+- You may need to restart `cmd.exe` or PowerShell to update the variable
 
-# Step 4: Compiling OpenMiner
+# Step 5: Running OpenMiner
 
-- Download the latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
-- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
-- Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build . --config Debug`
+## Using `cmd.exe`
 
+- Open two `cmd.exe` in `OpenMiner` folder
+- In the first one, run `server\openminer_server.exe`
+- In the second one, run `client\openminer.exe`
+
+## Using PowerShell
+
+- Open two PowerShell in `OpenMiner` folder
+- In the first one, run `Start-Process .\server\openminer_server.exe`
+- In the second one, run `Start-Process .\client\openminer.exe`
