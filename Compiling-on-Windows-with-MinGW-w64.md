@@ -20,7 +20,7 @@
 
 - You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0)
 - Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `SFML`, etc...)
-- You may need to delete `gamekit` and/or `SFML` folder and do the build steps described below if you have issues related to them
+- You may need to delete `gamekit` folder and do the build steps described below if you have issues related to it
 
 ## SDL2
 
@@ -80,12 +80,8 @@
 
 ## SFML
 
-- Download SFML source code [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-sources.zip) (you can check for update [here](https://github.com/SFML/SFML/releases))
-- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
-- Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build . --config Release`
-    - `cmake --install . --config Release --prefix C:\Libraries\SFML`
+- Download SFML development libraries for MinGW [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-windows-gcc-7.3.0-mingw-32-bit.zip) (you can check for updates [here](https://github.com/SFML/SFML/releases))
+- Extract the file to `C:\Libraries\SFML` (the `SFML` folder should contain `bin`, `include` and `lib` folders)
 
 # Step 3: Compiling OpenMiner
 
