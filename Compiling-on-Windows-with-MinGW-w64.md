@@ -47,7 +47,7 @@
 - Download tinyxml2 source code [here](https://github.com/leethomason/tinyxml2/archive/7.1.0.zip) (you can check for updates [here](https://github.com/leethomason/tinyxml2/releases))
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
 - Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
+    - `cmake . -G "MinGW Makefiles" -DBUILD_SHARED_LIBS:BOOL=OFF`
     - `cmake --build . --config Release`
     - `cmake --install . --config Release --prefix C:\Libraries\tinyxml2`
 
