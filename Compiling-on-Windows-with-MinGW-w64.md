@@ -100,8 +100,6 @@
     - `C:\Libraries\SDL2_image\i686-w64-mingw32\bin`
     - `C:\Libraries\SDL2_mixer\i686-w64-mingw32\bin`
     - `C:\Libraries\SDL2_ttf\i686-w64-mingw32\bin`
-    - `C:\Libraries\SFML\bin`
-    - `C:\Libraries\tinyxml2\bin`
 - You may need to restart `cmd.exe` or PowerShell to update the variable
 
 # Step 5: Running OpenMiner
