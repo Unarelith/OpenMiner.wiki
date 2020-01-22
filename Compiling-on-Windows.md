@@ -12,7 +12,7 @@
 - Go to the tinyxml2 folder and run these commands:
     - `cmake .`
     - `cmake --build . --config Release`
-    - `cmake --install .` (this commands needs administrator rights)
+    - `cmake --install . --config Release` (this commands needs administrator rights)
 - Move `C:\Program Files (x86)\tinyxml2` to `C:\Libraries\tinyxml2`
 
 ## glm
@@ -51,16 +51,6 @@
 - Extract glew zip
 - Move glew folder containing `include` and `lib` to `C:\Libraries\glew`
 
-## GameKit
-
-- Download latest source files of GameKit [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
-- Extract GameKit zip
-- Go to the GameKit folder and run these commands:
-    - `cmake .`
-    - `cmake --build . --config Release`
-    - `cmake --install .` (this commands needs administrator rights)
-- Move `C:\Program Files (x86)\gamekit` to `C:\Libraries\gamekit`
-
 ## Lua
 
 - Download latest Lua binaries [here](http://luabinaries.sourceforge.net/)
@@ -74,13 +64,23 @@
 - Extract SFML zip
 - Move SFML folder to `C:\Libraries\SFML`
 
+## GameKit
+
+- Download latest source files of GameKit [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
+- Extract GameKit zip
+- Go to the GameKit folder and run these commands:
+    - `cmake .`
+    - `cmake --build . --config Debug`
+    - `cmake --install . --config Debug` (this commands needs administrator rights)
+- Move `C:\Program Files (x86)\gamekit` to `C:\Libraries\gamekit`
+
 # Build OpenMiner
 
 - Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
 - Extract OpenMiner zip
 - Go to the GameKit folder and run these commands:
     - `cmake .`
-    - `cmake --build . --config Release`
+    - `cmake --build . --config Debug`
 
 # Set environment variable PATH to find DLL files
 
