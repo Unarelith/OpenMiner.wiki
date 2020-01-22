@@ -1,4 +1,11 @@
-# Step 1: MinGW-w64 installation
+# Step 1: CMake and MinGW-w64 installation
+
+## CMake
+
+- Install CMake using the CMake Installer: https://cmake.org/download/
+    - During CMake installation make sure to **add CMake to system PATH**
+
+## MinGW-w64
 
 - Download MinGW-w64 installer [here](https://jaist.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe)
 - Save the path where you install the program, and install it
