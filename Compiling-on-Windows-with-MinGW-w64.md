@@ -106,14 +106,10 @@
 
 # Step 5: Running OpenMiner
 
-## Using `cmd.exe`
+- Copy `server/openminer_server.exe` and `client/openminer.exe` to the root of the project
+- Run `openminer_server.exe`
+- Run `openminer.exe`
 
-- Open two `cmd.exe` in `OpenMiner` folder
-- In the first one, run `server\openminer_server.exe`
-- In the second one, run `client\openminer.exe`
+# Troubleshooting
 
-## Using PowerShell
-
-- Open two PowerShell in `OpenMiner` folder
-- In the first one, run `Start-Process .\server\openminer_server.exe`
-- In the second one, run `Start-Process .\client\openminer.exe`
+- If you have issues with `libpng16-16.dll`, just copy the `.dll` files from `C:\Libraries\SDL2_image\lib\x86` to the root of the project
