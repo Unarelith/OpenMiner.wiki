@@ -19,7 +19,7 @@
 
 - Download latest version of glm as a ZIP [here](https://github.com/g-truc/glm/releases)
 - Extract glm zip
-- Copy `glm\glm` folder to `C:\Libraries\glm\include\glm`
+- Move `glm\glm` folder to `C:\Libraries\glm\include\glm`
 
 ## SDL2
 
