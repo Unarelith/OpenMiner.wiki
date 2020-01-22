@@ -1,4 +1,4 @@
-**IMPORTANT:** This page is supposed to work, but I ran into very weird issues while using MSVC, so I recommend using [this page](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
+**IMPORTANT:** This page is supposed to work, but I ran into very weird issues while using MSVC, so I recommend using [Compiling on Windows with MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
 
 # Dependencies installation
 
