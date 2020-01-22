@@ -13,42 +13,43 @@
     - `cmake .`
     - `cmake --build . --config Release`
     - `cmake --install .` (this commands needs administrator rights)
+- Move `C:\Program Files (x86)\tinyxml2` to `C:\Libraries\tinyxml2`
 
 ## glm
 
 - Download latest version of glm as a ZIP [here](https://github.com/g-truc/glm/releases)
 - Extract glm zip
-- Copy `glm\glm` folder to `C:\Program Files (x86)\glm\include\glm`
+- Copy `glm\glm` folder to `C:\Libraries\glm\include\glm`
 
 ## SDL2
 
 - Download latest version of SDL2 source code [here](https://www.libsdl.org/download-2.0.php)
 - Extract SDL2 zip
-- Move SDL2 folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2`
+- Move SDL2 folder containing `include` and `lib` to `C:\Libraries\SDL2`
 
 ## SDL2_image
 
 - Download latest version of SDL2_image development libraries [here](https://www.libsdl.org/projects/SDL_image/)
 - Extract SDL2_image zip
-- Move SDL2_image folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_image`
+- Move SDL2_image folder containing `include` and `lib` to `C:\Libraries\SDL2_image`
 
 ## SDL2_mixer
 
 - Download latest version of SDL2_mixer development libraries [here](https://www.libsdl.org/projects/SDL_mixer/)
 - Extract SDL2_mixer zip
-- Move SDL2_mixer folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_mixer`
+- Move SDL2_mixer folder containing `include` and `lib` to `C:\Libraries\SDL2_mixer`
 
 ## SDL2_ttf
 
 - Download latest version of SDL2_ttf development libraries [here](https://www.libsdl.org/projects/SDL_ttf/)
 - Extract SDL2_ttf zip
-- Move SDL2_ttf folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_ttf`
+- Move SDL2_ttf folder containing `include` and `lib` to `C:\Libraries\SDL2_ttf`
 
 ## glew
 
 - Download glew binaries [here](http://glew.sourceforge.net/index.html)
 - Extract glew zip
-- Move glew folder containing `include` and `lib` to `C:\Program Files (x86)\glew`
+- Move glew folder containing `include` and `lib` to `C:\Libraries\glew`
 
 ## GameKit
 
@@ -58,19 +59,20 @@
     - `cmake .`
     - `cmake --build . --config Release`
     - `cmake --install .` (this commands needs administrator rights)
+- Move `C:\Program Files (x86)\gamekit` to `C:\Libraries\gamekit`
 
 ## Lua
 
 - Download latest Lua binaries [here](http://luabinaries.sourceforge.net/)
 - Extract Lua zip
-- Move lua folder containing `include` to `C:\Program Files (x86)\lua`
+- Move lua folder containing `include` to `C:\Libraries\lua`
 - Move `.lib` file into new `lib` folder
 
 ## SFML
 
 - Download latest SFML binaries [here](https://github.com/SFML/SFML/releases)
 - Extract SFML zip
-- Move SFML folder to `C:\Program Files (x86)\SFML`
+- Move SFML folder to `C:\Libraries\SFML`
 
 
 # Build OpenMiner
