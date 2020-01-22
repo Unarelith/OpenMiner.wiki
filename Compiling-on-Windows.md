@@ -102,3 +102,7 @@
 - Copy `server/Release/openminer_server.exe` and `client/Release/openminer.exe` to the root of the project
 - Run `openminer_server.exe`
 - Run `openminer.exe`
+
+# Troubleshooting
+
+- If you have issues with `libpng16-16.dll`, just copy the `.dll` files from `C:\Libraries\SDL2_image\lib\x86` to the root of the project
