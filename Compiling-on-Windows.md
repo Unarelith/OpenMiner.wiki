@@ -23,25 +23,25 @@
 
 ## SDL2
 
-- Download latest version of SDL2 source code [here](https://www.libsdl.org/download-2.0.php)
+- Download latest version of SDL2 **development libraries** [here](https://www.libsdl.org/download-2.0.php)
 - Extract SDL2 zip
 - Move SDL2 folder containing `include` and `lib` to `C:\Libraries\SDL2`
 
 ## SDL2_image
 
-- Download latest version of SDL2_image development libraries [here](https://www.libsdl.org/projects/SDL_image/)
+- Download latest version of SDL2_image **development libraries** [here](https://www.libsdl.org/projects/SDL_image/)
 - Extract SDL2_image zip
 - Move SDL2_image folder containing `include` and `lib` to `C:\Libraries\SDL2_image`
 
 ## SDL2_mixer
 
-- Download latest version of SDL2_mixer development libraries [here](https://www.libsdl.org/projects/SDL_mixer/)
+- Download latest version of SDL2_mixer **development libraries** [here](https://www.libsdl.org/projects/SDL_mixer/)
 - Extract SDL2_mixer zip
 - Move SDL2_mixer folder containing `include` and `lib` to `C:\Libraries\SDL2_mixer`
 
 ## SDL2_ttf
 
-- Download latest version of SDL2_ttf development libraries [here](https://www.libsdl.org/projects/SDL_ttf/)
+- Download latest version of SDL2_ttf **development libraries** [here](https://www.libsdl.org/projects/SDL_ttf/)
 - Extract SDL2_ttf zip
 - Move SDL2_ttf folder containing `include` and `lib` to `C:\Libraries\SDL2_ttf`
 
