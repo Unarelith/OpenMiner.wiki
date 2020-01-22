@@ -7,7 +7,7 @@
 
 ## tinyxml2
 
-- Download latest version of tinyxml2 as a ZIP here: https://github.com/leethomason/tinyxml2/releases
+- Download latest version of tinyxml2 as a ZIP [here](https://github.com/leethomason/tinyxml2/releases)
 - Extract tinyxml2 zip
 - Go to the tinyxml2 folder and run these commands:
     - `cmake .`
@@ -16,30 +16,67 @@
 
 ## glm
 
-- Download latest version of glm as a ZIP here: https://github.com/g-truc/glm/releases
+- Download latest version of glm as a ZIP [here](https://github.com/g-truc/glm/releases)
 - Extract glm zip
 - Copy `glm\glm` folder to `C:\Program Files (x86)\glm\include\glm`
 
 ## SDL2
 
-- Download latest version of SDL2 source code here: https://www.libsdl.org/download-2.0.php
+- Download latest version of SDL2 source code [here](https://www.libsdl.org/download-2.0.php)
 - Extract SDL2 zip
 - Move SDL2 folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2`
 
 ## SDL2_image
 
-- Download latest version of SDL2_image development libraries here: https://www.libsdl.org/projects/SDL_image/
+- Download latest version of SDL2_image development libraries [here](https://www.libsdl.org/projects/SDL_image/)
 - Extract SDL2_image zip
 - Move SDL2_image folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_image`
 
 ## SDL2_mixer
 
-- Download latest version of SDL2_mixer development libraries here: https://www.libsdl.org/projects/SDL_mixer/
+- Download latest version of SDL2_mixer development libraries [here](https://www.libsdl.org/projects/SDL_mixer/)
 - Extract SDL2_mixer zip
 - Move SDL2_mixer folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_mixer`
 
 ## SDL2_ttf
 
-- Download latest version of SDL2_ttf development libraries here: https://www.libsdl.org/projects/SDL_ttf/
+- Download latest version of SDL2_ttf development libraries [here](https://www.libsdl.org/projects/SDL_ttf/)
 - Extract SDL2_ttf zip
 - Move SDL2_ttf folder containing `include` and `lib` to `C:\Program Files (x86)\SDL2_ttf`
+
+## glew
+
+- Download glew binaries [here](http://glew.sourceforge.net/index.html)
+- Extract glew zip
+- Move glew folder containing `include` and `lib` to `C:\Program Files (x86)\glew`
+
+## GameKit
+
+- Download latest source files of GameKit [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
+- Extract GameKit zip
+- Go to the GameKit folder and run these commands:
+    - `cmake .`
+    - `cmake --build . --config Release`
+    - `cmake --install .` (this commands needs administrator rights)
+
+## Lua
+
+- Download latest Lua binaries [here](http://luabinaries.sourceforge.net/)
+- Extract Lua zip
+- Move lua folder containing `include` to `C:\Program Files (x86)\lua`
+- Move `.lib` file into new `lib` folder
+
+## SFML
+
+- Download latest SFML binaries [here](https://github.com/SFML/SFML/releases)
+- Extract SFML zip
+- Move SFML folder to `C:\Program Files (x86)\SFML`
+
+
+# Build OpenMiner
+
+- Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
+- Extract OpenMiner zip
+- Go to the GameKit folder and run these commands:
+    - `cmake .`
+    - `cmake --build . --config Release`
