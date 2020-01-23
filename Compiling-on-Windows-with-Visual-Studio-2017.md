@@ -1,5 +1,3 @@
-**IMPORTANT:** This page is supposed to work, but I ran into very weird issues while using MSVC, so I recommend using [Compiling on Windows with MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
-
 # Dependencies installation
 
 ## CMake
@@ -12,7 +10,7 @@
 - Download latest version of tinyxml2 as a ZIP [here](https://github.com/leethomason/tinyxml2/releases)
 - Extract tinyxml2 zip
 - Go to the tinyxml2 folder and run these commands:
-    - `cmake .`
+    - `cmake . -G "Visual Studio 15 2017"`
     - `cmake --build . --config Release`
     - `cmake --install . --config Release` (this commands needs administrator rights)
 - Move `C:\Program Files (x86)\tinyxml2` to `C:\Libraries\tinyxml2`
@@ -71,7 +69,7 @@
 - Download latest source files of GameKit [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
 - Extract GameKit zip
 - Go to the GameKit folder and run these commands:
-    - `cmake .`
+    - `cmake . -G "Visual Studio 15 2017"`
     - `cmake --build . --config Debug`
     - `cmake --install . --config Debug` (this commands needs administrator rights)
 - Move `C:\Program Files (x86)\gamekit` to `C:\Libraries\gamekit`
@@ -81,7 +79,7 @@
 - Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract OpenMiner zip
 - Go to the GameKit folder and run these commands:
-    - `cmake .`
+    - `cmake . -G "Visual Studio 15 2017"`
     - `cmake --build . --config Debug`
 
 # Set environment variable PATH to find DLL files
