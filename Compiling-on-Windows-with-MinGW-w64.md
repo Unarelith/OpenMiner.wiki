@@ -118,8 +118,8 @@
 ## Using PowerShell
 
 - Open two PowerShell in OpenMiner folder
-- In the first one, run `& .\server\openminer_server.exe`
-- In the second one, run `& .\client\openminer.exe`
+- In the first one, run `.\server\openminer_server.exe`
+- In the second one, run `.\client\openminer.exe`
 
 # Troubleshooting
 
