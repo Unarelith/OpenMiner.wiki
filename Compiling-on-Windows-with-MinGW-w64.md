@@ -118,4 +118,4 @@
 
 # Troubleshooting
 
-- If you have issues with `libpng16-16.dll`, just copy the `.dll` files from `C:\Libraries\SDL2_image\lib\x86` to the root of the project
+- If you have issues with `libpng16-16.dll`, just copy the `.dll` files from `C:\Libraries\SDL2_image\i686-w64-mingw32\bin` to the root of the project
