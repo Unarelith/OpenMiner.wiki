@@ -104,6 +104,11 @@
 
 # Step 5: Running OpenMiner
 
+## Using File Explorer
+
+- Copy `server\openminer_server.exe` to the root of the project and run it
+- Copy `client\openminer.exe` to the root of the project and run it
+
 ## Using cmd.exe
 
 - Open two `cmd.exe` in OpenMiner folder
