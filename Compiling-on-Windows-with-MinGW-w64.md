@@ -104,9 +104,17 @@
 
 # Step 5: Running OpenMiner
 
-- Copy `server/openminer_server.exe` and `client/openminer.exe` to the root of the project
-- Run `openminer_server.exe`
-- Run `openminer.exe`
+## Using cmd.exe
+
+- Open two `cmd.exe` in OpenMiner folder
+- In the first one, run `server\openminer_server.exe`
+- In the second one, run `client\openminer.exe`
+
+## Using PowerShell
+
+- Open two PowerShell in OpenMiner folder
+- In the first one, run `& .\server\openminer_server.exe`
+- In the second one, run `& .\client\openminer.exe`
 
 # Troubleshooting
 
