@@ -55,7 +55,7 @@
 
 - Download glm package [here](https://github.com/g-truc/glm/releases/download/0.9.9.7/glm-0.9.9.7.zip) (you can check for update [here](https://github.com/g-truc/glm/releases))
 - Extract the ZIP
-- Move the `glm` folder containing `glm.hpp` inside `C:\Libraries\glm\include\` (you should have `C:\Libraries\glm\include\glm\glm.hpp`
+- Move the `glm` folder containing `glm.hpp` inside `C:\Libraries\glm\include\` (you should have `C:\Libraries\glm\include\glm\glm.hpp`)
 
 ## glew
 
