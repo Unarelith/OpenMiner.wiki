@@ -102,9 +102,32 @@
 
 # Step 5: Running OpenMiner
 
-- Copy `server/Debug/openminer_server.exe` and `client/Debug/openminer.exe` to the root of the project
-- Run `openminer_server.exe`
-- Run `openminer.exe`
+## Using Visual Studio 2017
+
+- Open `openminer.sln` with Visual Studio 2017
+- Right click on `openminer` project, then Properties → Debug → Working Directory → Set to `..`
+- Same with `openminer_server`
+- Go to solution properties → Common Properties → Startup Project and select Multiple startup projects
+- Select `Start` for `openminer` and `openminer_server`
+- Reorder the list so that `openminer_server` is the first one, and `openminer` is the second one
+- Run the solution
+
+## Using File Explorer
+
+- Copy `server\Debug\openminer_server.exe` to the root of the project and run it
+- Copy `client\Debug\openminer.exe` to the root of the project and run it
+
+## Using cmd.exe
+
+- Open two `cmd.exe` in OpenMiner folder
+- In the first one, run `server\openminer_server.exe`
+- In the second one, run `client\openminer.exe`
+
+## Using PowerShell
+
+- Open two PowerShell in OpenMiner folder
+- In the first one, run `.\server\openminer_server.exe`
+- In the second one, run `.\client\openminer.exe`
 
 # Troubleshooting
 
