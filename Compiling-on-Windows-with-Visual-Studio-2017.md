@@ -1,19 +1,18 @@
-# Dependencies installation
-
-## CMake
+# Step 1: CMake installation
 
 - Install CMake using the CMake Installer: https://cmake.org/download/
     - During CMake installation make sure to **add CMake to system PATH**
+
+# Step 2: Libraries installation
 
 ## tinyxml2
 
 - Download latest version of tinyxml2 as a ZIP [here](https://github.com/leethomason/tinyxml2/releases)
 - Extract tinyxml2 zip
 - Go to the tinyxml2 folder and run these commands:
-    - `cmake . -G "Visual Studio 15 2017"`
+    - `cmake . -G "Visual Studio 15 2017" -DBUILD_SHARED_LIBS:BOOL=OFF`
     - `cmake --build . --config Release`
-    - `cmake --install . --config Release` (this commands needs administrator rights)
-- Move `C:\Program Files (x86)\tinyxml2` to `C:\Libraries\tinyxml2`
+    - `cmake --install . --config Release --prefix C:\Libraries\tinyxml2` (this commands needs administrator rights)
 
 ## glm
 
@@ -71,10 +70,9 @@
 - Go to the GameKit folder and run these commands:
     - `cmake . -G "Visual Studio 15 2017"`
     - `cmake --build . --config Debug`
-    - `cmake --install . --config Debug` (this commands needs administrator rights)
-- Move `C:\Program Files (x86)\gamekit` to `C:\Libraries\gamekit`
+    - `cmake --install . --config Debug --prefix C:\Libraries\gamekit` (this commands needs administrator rights)
 
-# Build OpenMiner
+# Step 3: Compiling OpenMiner
 
 - Download latest OpenMiner source [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract OpenMiner zip
@@ -82,7 +80,7 @@
     - `cmake . -G "Visual Studio 15 2017"`
     - `cmake --build . --config Debug`
 
-# Set environment variable PATH to find DLL files
+# Step 4: Setting PATH environment variable
 
 - Press Windows key and type "env", you should see something like "Edit environment variables", click on that
 - On the popup, select "Environment variables..."
@@ -97,7 +95,7 @@
     - `C:\Libraries\tinyxml2\bin`
 - Press "Ok" on all the windows
 
-# Running OpenMiner
+# Step 5: Running OpenMiner
 
 - Copy `server/Release/openminer_server.exe` and `client/Release/openminer.exe` to the root of the project
 - Run `openminer_server.exe`
