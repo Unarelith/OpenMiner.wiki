@@ -1,32 +1,56 @@
-## 2013/02/13 - Commit 1eceb70e
+## First block display
+
+- **Date:** 2013/02/13
+- **Commit:** [1eceb70e](https://github.com/Unarelith/OpenMiner/commit/1eceb70e375eef3fe3003b304b71b331c431e713)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-02-13_1eceb70e.png)
 
-## 2013/02/26 - Commit b3e1f03d
+## Added ability to add/remove blocks
+
+- **Date:** 2013/02/26
+- **Commit:** [b3e1f03d](https://github.com/Unarelith/OpenMiner/commit/b3e1f03df184baf7514c3b72bb6543badc5c4950)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-02-26_b3e1f03d.png)
 
-## 2013/05/01 - Commit b930cf6d
+## First real world gen
+
+- **Date:** 2013/05/01
+- **Commit:** [b930cf6d](https://github.com/Unarelith/OpenMiner/commit/b930cf6d962b65c5edf20fed2f4075848ffef98f)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-05-01_b930cf6d.png)
 
-## 2013/05/21 - Commit 95fe388a
+## First attempt at cave generation
+
+- **Date:** 2013/05/21
+- **Commit:** [95fe388a](https://github.com/Unarelith/OpenMiner/commit/95fe388a29f5bab38f8ab8194518b938a3a38583)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-05-21_95fe388a.png)
 
-## 2013/05/31 - Commit b65bca23
+## Second attempt at cave generation
+
+- **Date:** 2013/05/31
+- **Commit:** [b65bca23](https://github.com/Unarelith/OpenMiner/commit/b65bca237c0f92eed98f2b562522c6dda1cb7982)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-05-31_b65bca23.png)
 
-## 2013/06/13 - Commit 8eba8454
+## New world gen
+
+- **Date:** 2013/06/13
+- **Commit:** [8eba8454](https://github.com/Unarelith/OpenMiner/commit/8eba845421efff6ce941f8550ff79e6364970fd5)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-06-13_8eba8454.png)
 
-## 2014/12/29 - Commit 6ce01710
+## Rewrite of the project, more than one year later
+
+- **Date:** 2014/12/29
+- **Commit:** [6ce01710](https://github.com/Unarelith/OpenMiner/commit/6ce01710d9b2fb07816375eab073a6fb7407f2fc)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2014-12-29_6ce01710.png)
 
-## 2018/06/24 - Commit a77da9a4
+## Second rewrite of the project, almost 4 years later
+
+- **Date:** 2018/06/24
+- **Commit:** [a77da9a4](https://github.com/Unarelith/OpenMiner/commit/a77da9a4eaef82388008001b7122f3d730086f60)
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2018-06-24_a77da9a4.png)
 
