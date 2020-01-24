@@ -11,8 +11,8 @@
 - Extract tinyxml2 zip
 - Go to the tinyxml2 folder and run these commands:
     - `cmake . -G "Visual Studio 15 2017" -DBUILD_SHARED_LIBS:BOOL=OFF`
-    - `cmake --build . --config Release`
-    - `cmake --install . --config Release --prefix C:\Libraries\tinyxml2` (this commands needs administrator rights)
+    - `cmake --build . --config Debug`
+    - `cmake --install . --config Debug --prefix C:\Libraries\tinyxml2` (this commands needs administrator rights)
 
 ## glm
 
