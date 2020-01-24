@@ -96,7 +96,7 @@
 
 # Step 5: Running OpenMiner
 
-- Copy `server/Release/openminer_server.exe` and `client/Release/openminer.exe` to the root of the project
+- Copy `server/Debug/openminer_server.exe` and `client/Debug/openminer.exe` to the root of the project
 - Run `openminer_server.exe`
 - Run `openminer.exe`
 
