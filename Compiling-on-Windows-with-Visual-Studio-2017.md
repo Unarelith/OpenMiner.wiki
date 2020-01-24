@@ -91,8 +91,6 @@
     - `C:\Libraries\SDL2_image\lib\x86`
     - `C:\Libraries\SDL2_mixer\lib\x86`
     - `C:\Libraries\SDL2_ttf\lib\x86`
-    - `C:\Libraries\SFML\bin`
-    - `C:\Libraries\tinyxml2\bin`
 - Press "Ok" on all the windows
 
 # Step 5: Running OpenMiner
