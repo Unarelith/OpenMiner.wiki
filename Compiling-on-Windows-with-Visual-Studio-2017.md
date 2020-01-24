@@ -5,6 +5,12 @@
 
 # Step 2: Libraries installation
 
+## Download already prepared Libraries folder
+
+- You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/cp9obqwhj1csz5b/Libraries-MSVC.zip?dl=0)
+- Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `SFML`, etc...)
+- You may need to delete `gamekit` folder and do the build steps described below if you have issues related to it
+
 ## tinyxml2
 
 - Download latest version of tinyxml2 as a ZIP [here](https://github.com/leethomason/tinyxml2/releases)
