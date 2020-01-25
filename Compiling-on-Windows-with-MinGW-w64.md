@@ -48,8 +48,8 @@
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
 - Run these commands:
     - `cmake . -G "MinGW Makefiles" -DBUILD_SHARED_LIBS:BOOL=OFF`
-    - `cmake --build . --config Release`
-    - `cmake --install . --config Release --prefix C:\Libraries\tinyxml2`
+    - `cmake --build .`
+    - `cmake --install . --prefix C:\Libraries\tinyxml2`
 
 ## glm
 
@@ -68,8 +68,8 @@
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
 - Run these commands:
     - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build . --config Debug`
-    - `cmake --install . --config Debug --prefix C:\Libraries\gamekit`
+    - `cmake --build .`
+    - `cmake --install . --prefix C:\Libraries\gamekit`
 
 ## Lua
 
@@ -89,7 +89,7 @@
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
 - Run these commands:
     - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build . --config Debug`
+    - `cmake --build .`
 
 # Step 4: Setting PATH environment variable
 
