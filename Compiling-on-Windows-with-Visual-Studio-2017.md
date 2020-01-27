@@ -68,7 +68,7 @@
 - Download latest SFML binaries [here](https://github.com/SFML/SFML/releases)
 - Extract SFML zip
 - Move SFML folder to `C:\Libraries\SFML`
-- **NB:** If you're using Visual Studio 2019, you'll need to compile SFML yourself. Refer to GameKit compilation below for the steps.
+- **NB: If you're using Visual Studio 2019, you'll need to compile SFML yourself. Refer to GameKit compilation below for the steps.**
 
 ## GameKit
 
