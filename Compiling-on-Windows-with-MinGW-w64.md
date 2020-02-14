@@ -88,7 +88,7 @@
 - Download the latest OpenMiner source code [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
 - Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
+    - `cmake . -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug` (you can also use `Release` instead of `Debug` here)
     - `cmake --build .`
 
 # Step 4: Setting PATH environment variable
