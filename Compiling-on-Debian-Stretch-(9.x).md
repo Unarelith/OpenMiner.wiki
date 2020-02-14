@@ -47,5 +47,6 @@ sudo apt install gcc-7 g++-7
 ```
 git clone git://github.com/Quent42340/OpenMiner.git
 cd OpenMiner
-CC=gcc-7 CXX=g++-7 cmake . && make -j8
+CC=gcc-7 CXX=g++-7 cmake . -DCMAKE_BUILD_TYPE=Debug # you can also use Release here
+make -j8
 ```
