@@ -16,7 +16,7 @@ sudo apt install libglm-dev libtinyxml2-dev libsdl2-dev libsdl2-image-dev libsdl
 
 ## Compiling GameKit
 
-```
+```sh
 git clone git://github.com/Quent42340/GameKit.git
 cd GameKit
 cmake . && make -j8
@@ -27,7 +27,7 @@ sudo make install
 
 **WARNING:** This will copy files in `/usr/include/` and could erase existing ones. These files won't be handled by package manager so be sure to keep track of them.
 
-```
+```sh
 sudo apt install libsfml-dev liblua5.2-dev
 sudo cp /usr/include/lua5.2/* /usr/include/
 ```
@@ -36,7 +36,7 @@ sudo cp /usr/include/lua5.2/* /usr/include/
 
 **WARNING:** This will upgrade `libstdc++6` to its latest version and enable `testing` repo, only do this if you're sure of what you're doing.
 
-```
+```sh
 su -c "echo 'deb http://deb.debian.org/debian/ testing main' >> /etc/apt/sources.list"
 sudo apt update
 sudo apt install gcc-7 g++-7
@@ -44,7 +44,7 @@ sudo apt install gcc-7 g++-7
 
 ## Compiling OpenMiner
 
-```
+```sh
 git clone git://github.com/Quent42340/OpenMiner.git
 cd OpenMiner
 CC=gcc-7 CXX=g++-7 cmake . -DCMAKE_BUILD_TYPE=Debug # you can also use Release here
