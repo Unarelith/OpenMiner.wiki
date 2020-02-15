@@ -4,6 +4,25 @@
 	- [ClientOk](#clientok)
 	- [ClientRefused](#clientrefused)
 - [Input commands](#input-commands)
+	- [KeyState](#keystate)
+- [Chunk commands](#chunk-commands)
+	- [ChunkData](#chunkdata)
+	- [ChunkRequest](#chunkrequest)
+- [Player commands](#player-commands)
+	- [PlayerPlaceBlock](#playerplaceblock)
+	- [PlayerDigBlock](#playerdigblock)
+	- [PlayerInvUpdate](#playerinvupdate)
+	- [PlayerPosUpdate](#playerposupdate)
+	- [PlayerSpawn](#playerspawn)
+	- [PlayerInventory](#playerinventory)
+- [Block commands](#block-commands)
+	- [BlockUpdate](#blockupdate)
+	- [BlockActivated](#blockactivated)
+	- [BlockGUIData](#blockguidata)
+	- [BlockInvUpdate](#blockinvupdate)
+	- [BlockDataUpdate](#blockdataupdate)
+- [Registry commands](#registry-commands)
+	- [RegistryData](#registrydata)
 
 # Client commands
 
@@ -68,5 +87,29 @@ This packet is sent from a server to tell a client that it has been refused.
 | - Keycode        | u32        |                                                      |
 | - Is key pressed | bool       |                                                      |
 
+# Chunk commands
 
+## ChunkData
+## ChunkRequest
+
+# Player commands
+
+## PlayerPlaceBlock
+## PlayerDigBlock
+## PlayerInvUpdate
+## PlayerPosUpdate
+## PlayerSpawn
+## PlayerInventory
+
+# Block commands
+
+## BlockUpdate
+## BlockActivated
+## BlockGUIData
+## BlockInvUpdate
+## BlockDataUpdate
+
+# Registry commands
+
+## RegistryData
 
