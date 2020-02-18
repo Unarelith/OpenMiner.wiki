@@ -37,7 +37,7 @@ local mod = LuaMod.new("mymod")
 mod:block {
 	id = "myblock",
 	name = "My Block",
-	texture = "myblock.png",
+	tiles = "myblock.png",
 	hardness = 3,
 	harvest_requirements = 1,
 	on_tick = function(pos, player, chunk, world) end,
@@ -47,7 +47,7 @@ mod:block {
 mod:item {
 	id = "mymod:myitem",
 	name = "My Item",
-	texture = 331,
+	tiles = "myitem.png",
 }
 
 mod:crafting_recipe {
