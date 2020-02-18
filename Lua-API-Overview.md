@@ -37,7 +37,7 @@ local mod = LuaMod.new("mymod")
 mod:block {
 	id = "myblock",
 	name = "My Block",
-	texture = 251, -- Will change to a filename soon
+	texture = "myblock.png",
 	hardness = 3,
 	harvest_requirements = 1,
 	on_tick = function(pos, player, chunk, world) end,
