@@ -18,7 +18,7 @@
 
 ## Download already prepared Libraries folder
 
-- You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0)
+- You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0) (this package is different from the Visual Studio 2017 one)
 - Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `SFML`, etc...)
 - You may need to delete `gamekit` folder and do the build steps described below if you have issues related to it
 
