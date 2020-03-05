@@ -1,3 +1,5 @@
+[Home](https://github.com/Unarelith/OpenMiner/wiki/Home)
+
 #### Compilation
 
 - [MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64)
