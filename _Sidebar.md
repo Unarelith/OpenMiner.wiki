@@ -10,7 +10,8 @@
 #### Documentation
 
 - [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
-- [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
+    - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
+    - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
 - [Lua API](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Overview)
     - [Blocks](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Blocks)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
