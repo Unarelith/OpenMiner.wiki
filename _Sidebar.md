@@ -1,4 +1,4 @@
-### Wiki
+### OpenMiner Wiki
 
 [Home](https://github.com/Unarelith/OpenMiner/wiki/Home)
 
