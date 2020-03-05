@@ -1,9 +1,9 @@
-### Compilation
+#### Compilation
 
-- [Compiling on Windows with MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64)
-- [Compiling on Windows with Visual Studio 2017](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-Visual-Studio-2017)
+- [MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64)
+- [Visual Studio 2017](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-Visual-Studio-2017)
 
-### Documentation
+#### Documentation
 
 - Lua API
     - [Overview](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Overview)
