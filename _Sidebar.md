@@ -14,7 +14,7 @@
     - [Blocks](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Blocks)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
 
-### Other
+#### Other
 
 - [History of OpenMiner](https://github.com/Unarelith/OpenMiner/wiki/History-of-OpenMiner)
 
