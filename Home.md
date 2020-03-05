@@ -7,7 +7,13 @@ Welcome to the OpenMiner wiki!
 
 # Documentation
 
+- [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
 - [Lua API](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Overview)
     - [Blocks](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Blocks)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
+
+# Other
+
+- [History of OpenMiner](https://github.com/Unarelith/OpenMiner/wiki/History-of-OpenMiner)
+
 
