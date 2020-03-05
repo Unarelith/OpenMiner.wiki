@@ -8,7 +8,7 @@ Welcome to the OpenMiner wiki!
 # Documentation
 
 - Lua API
-    - [Overview](Lua-API:-Overview)
-    - [Blocks](Lua-API:-Blocks)
+    - [Overview](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Overview)
+    - [Blocks](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Blocks)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
 
