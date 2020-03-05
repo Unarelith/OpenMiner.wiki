@@ -4,6 +4,8 @@
     - [HUD and GUI](#hud-and-gui)
 - [Server flow](#server-flow)
 
+The goal of this page is to quickly explain what is the global structure of the engine.
+
 # Client flow
 
 The main class for the client is `ClientApplication`.
