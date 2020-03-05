@@ -1,3 +1,5 @@
+### Wiki
+
 [Home](https://github.com/Unarelith/OpenMiner/wiki/Home)
 
 #### Compilation
