@@ -19,7 +19,7 @@ Static private members should be prefixed by a `s_`.
 
 The prefix _is_ should be used for boolean variables and methods (ex: `isSet`, `isFinished`, `isVisible`, `isFound`, `isOpen`).
 
-There are a few alternatives to the is prefix that fit better in some situations. These are the has, can and should prefixes (ex: `hasLicense`, `canEvaluate`, `shouldSort`).
+There are a few alternatives to the _is_ prefix that fit better in some situations. These are the _has_, _can_ and _should_ prefixes (ex: `hasLicense`, `canEvaluate`, `shouldSort`).
 
 Usually, a variable that will store an amount of items will be named `itemCount` and not `nItems`.
 
