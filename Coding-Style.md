@@ -1,4 +1,5 @@
 - [Naming](#naming)
+- [Pointers and references](#pointer-and-references)
 - [Indentation](#indentation)
 - [Operators](#operators)
 - [Class](#class)
@@ -21,6 +22,23 @@ The prefix _is_ should be used for boolean variables and methods (ex: `isSet`, `
 There are a few alternatives to the is prefix that fit better in some situations. These are the has, can and should prefixes (ex: `hasLicense`, `canEvaluate`, `shouldSort`).
 
 Usually, a variable that will store an amount of items will be named `itemCount` and not `nItems`.
+
+# Pointer and references
+
+Only use a pointer when needed, always prefer using references.
+
+The `&`/`*` should be placed before the name of the variable.
+
+Examples:
+- `const Item &item`: valid
+- `Biome *biome`: valid
+- `Recipe* recipe`: invalid
+
+If an object is bigger than 64 bits, always pass it using a const reference, never pass it by copy.
+
+Examples:
+- `void setItems(const std::vector<Item> &items);`: valid
+- `void setItems(std::vector<Item> items);`: invalid
 
 # Indentation
 
