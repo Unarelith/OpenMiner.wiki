@@ -1,6 +1,7 @@
 - [Naming](#naming)
 - [Pointers and references](#pointer-and-references)
 - [Indentation](#indentation)
+- [Line length](#line-length)
 - [Operators](#operators)
 - [Class](#class)
 - [Function](#function)
@@ -51,6 +52,10 @@ Example:
 ```
 
 Here, the `.` represents tabs and `_` represents spaces.
+
+# Line length
+
+There's currently no hard limit on line length, but try to keep the length below 100 chars when possible.
 
 # Operators
 
