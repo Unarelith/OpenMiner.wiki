@@ -1,5 +1,6 @@
 - [Attributes](#attributes)
-    - [Types](#types)
+    - [Data types](#data-types)
+    - [Draw types](#draw-types)
 - [Functions](#functions)
     - [on_block_placed](#on_block_placed)
     - [on_block_activatd](#on_block_activated)
@@ -22,17 +23,26 @@ Blocks can have the following attributes:
 | is_light_source      | bool          | Whether or not the block is a light source           |
 | is_rotatable         | bool          | Whether or not the block is rotatable                |
 | bounding_box         | float[6]      | Bounding box of the block {x,y,z,w,d,h}              |
-| draw_type            | u8            | Draw type of the block                               |
+| draw_type            | string        | Draw type of the block (see [Draw types](https://github.com/Unarelith/OpenMiner/wiki/Lua-API%3A-Blocks/_edit#draw-types)) |
 | item_drop            | ItemStack     | Item stack that is dropped when the block is broken  |
 | color_multiplier     | u8[4]         | Only grayscale colors are affected by this attribute |
 
 NB: Attributes with a `*` means they're mandatory
 
-## Types
+## Data types
 
 `ItemStack` is a table composed of:
 - `id` (`string`): item id with the "mod:" prefix
 - `amount` (`u16`): amount in the stack
+
+## Draw types
+
+The currently allowed draw type values are:
+- `solid`
+- `xshape`
+- `leaves`
+- `liquid`
+- `glass`
 
 # Functions
 
