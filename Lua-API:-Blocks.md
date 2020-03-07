@@ -23,7 +23,7 @@ Blocks can have the following attributes:
 | is_light_source      | bool          | Whether or not the block is a light source           |
 | is_rotatable         | bool          | Whether or not the block is rotatable                |
 | bounding_box         | float[6]      | Bounding box of the block {x,y,z,w,d,h}              |
-| draw_type            | string        | Draw type of the block (see [Draw types](https://github.com/Unarelith/OpenMiner/wiki/Lua-API%3A-Blocks#draw-types)) |
+| draw_type            | string        | Draw type of the block (see [Draw types](#draw-types)) |
 | item_drop            | ItemStack     | Item stack that is dropped when the block is broken  |
 | color_multiplier     | u8[4]         | Only grayscale colors are affected by this attribute |
 
