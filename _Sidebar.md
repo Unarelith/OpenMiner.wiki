@@ -12,7 +12,7 @@
 - [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
     - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
     - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
-- Lua API
+- [Lua API](https://openminer.readthedocs.io/en/latest/)
     - [Core API](https://openminer.readthedocs.io/en/latest/lua-api-core/)
     - [Mod API](https://openminer.readthedocs.io/en/latest/lua-api-mod/)
         - [Block](https://openminer.readthedocs.io/en/latest/lua-api-block/)
