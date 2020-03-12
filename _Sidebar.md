@@ -12,8 +12,8 @@
 - [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
     - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
     - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
-- [Lua API](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Overview)
-    - [Blocks](https://github.com/Unarelith/OpenMiner/wiki/Lua-API:-Blocks)
+- [Lua API](https://openminer.readthedocs.io/en/latest/lua-api-overview/)
+    - [Blocks](https://openminer.readthedocs.io/en/latest/lua-api-blocks/)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
 
 #### Other
