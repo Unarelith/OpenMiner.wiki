@@ -1,4 +1,9 @@
-# Step 1: CMake and MinGW-w64 installation
+# Step 1: Git, CMake and MinGW-w64 installation
+
+## Git
+
+- Install Git using the [official installer](https://git-scm.com/download/win)
+    - During Git installation, make sure to select "commit Unix-style line endings" when prompted
 
 ## CMake
 
@@ -16,11 +21,10 @@
 
 # Step 2: Libraries installation
 
-## Download already prepared Libraries folder
+## Download already prepared Libraries folder (recommended)
 
 - You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0) (this package is different from the one for Visual Studio 2017)
-- Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `SFML`, etc...)
-- You may need to delete `gamekit` folder and do the build steps described below if you have issues related to it
+- Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `glm`, etc...)
 
 ## SDL2
 
@@ -53,7 +57,7 @@
 
 ## glm
 
-- Download glm package [here](https://github.com/g-truc/glm/releases/download/0.9.9.7/glm-0.9.9.7.zip) (you can check for update [here](https://github.com/g-truc/glm/releases))
+- Download glm package [here](https://github.com/g-truc/glm/releases/download/0.9.9.7/glm-0.9.9.7.zip) (you can check for updates [here](https://github.com/g-truc/glm/releases))
 - Extract the ZIP
 - Move the `glm` folder containing `glm.hpp` inside `C:\Libraries\glm\include\` (you should have `C:\Libraries\glm\include\glm\glm.hpp`)
 
@@ -62,15 +66,6 @@
 - Download the latest glew package [here](https://sourceforge.net/projects/glew/files/latest/download)
 - Extract the file to `C:\Libraries\glew` (the `glew` folder should contain `bin`, `include` and `lib` folders)
 
-## GameKit
-
-- Download the latest GameKit source code [here](https://codeload.github.com/Unarelith/GameKit/zip/master)
-- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
-- Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build .`
-    - `cmake --install . --prefix C:\Libraries\gamekit`
-
 ## Lua
 
 - Download Lua development libraries [here](https://jaist.dl.sourceforge.net/project/luabinaries/5.3.5/Windows%20Libraries/Static/lua-5.3.5_Win32_mingw6_lib.zip) (you can check for update [here](http://luabinaries.sourceforge.net/))
@@ -78,18 +73,13 @@
 - Move `liblua53.a` into a new folder named `lib`
 - The folder `C:\Libraries\lua` should contain `include` and `lib` folders
 
-## SFML
-
-- Download SFML development libraries for MinGW [here](https://github.com/SFML/SFML/releases/download/2.5.1/SFML-2.5.1-windows-gcc-7.3.0-mingw-32-bit.zip) (you can check for updates [here](https://github.com/SFML/SFML/releases))
-- Extract the file to `C:\Libraries\SFML` (the `SFML` folder should contain `bin`, `include` and `lib` folders)
-
 # Step 3: Compiling OpenMiner
 
 - Download the latest OpenMiner source code [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
 - Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
 - Run these commands:
-    - `cmake . -G "MinGW Makefiles"`
-    - `cmake --build .`
+    - `cmake -B build -G "MinGW Makefiles" .`
+    - `cmake --build build -j8`
 
 # Step 4: Setting PATH environment variable
 
@@ -106,20 +96,17 @@
 
 ## Using File Explorer
 
-- Copy `server\openminer_server.exe` to the root of the project and run it
-- Copy `client\openminer.exe` to the root of the project and run it
+- Copy `build\openminer.exe` to the root of the project and run it
 
 ## Using cmd.exe
 
-- Open two `cmd.exe` in OpenMiner folder
-- In the first one, run `server\openminer_server.exe`
-- In the second one, run `client\openminer.exe`
+- Open a `cmd.exe` in OpenMiner folder
+- Run `build\openminer.exe`
 
 ## Using PowerShell
 
-- Open two PowerShell in OpenMiner folder
-- In the first one, run `.\server\openminer_server.exe`
-- In the second one, run `.\client\openminer.exe`
+- Open a PowerShell in OpenMiner folder
+- Run `.\build\openminer.exe`
 
 # Troubleshooting
 
