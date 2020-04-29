@@ -1,3 +1,5 @@
+**Note:** We recommend using the [MinGW guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead of this one.
+
 # Step 1: CMake installation
 
 - Install CMake using the CMake Installer: https://cmake.org/download/
