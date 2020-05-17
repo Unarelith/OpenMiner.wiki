@@ -26,26 +26,6 @@
 - You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0) (this package is different from the one for Visual Studio 2017)
 - Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `glm`, etc...)
 
-## SDL2
-
-- Download SDL2 **development libraries** for MinGW [here](https://www.libsdl.org/release/SDL2-devel-2.0.10-mingw.tar.gz) (you can check for updates [here](https://www.libsdl.org/download-2.0.php))
-- Extract the file to `C:\Libraries\SDL2` (the `SDL2` folder should contain `i686-w64-mingw32` folder)
-
-## SDL2_image
-
-- Downlaod SDL2_image **development libraries** for MinGW [here](https://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.5-mingw.tar.gz) (you can check for update [here](https://www.libsdl.org/projects/SDL_image/))
-- Extract the file to `C:\Libraries\SDL2_image` (the `SDL2_image` folder should contain `i686-w64-mingw32` folder)
-
-## SDL2_mixer
-
-- Downlaod SDL2_mixer **development libraries** for MinGW [here](https://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-devel-2.0.4-mingw.tar.gz) (you can check for update [here](https://www.libsdl.org/projects/SDL_mixer/))
-- Extract the file to `C:\Libraries\SDL2_mixer` (the `SDL2_mixer` folder should contain `i686-w64-mingw32` folder)
-
-## SDL2_ttf
-
-- Downlaod SDL2_ttf **development libraries** for MinGW [here](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-devel-2.0.15-mingw.tar.gz) (you can check for update [here](https://www.libsdl.org/projects/SDL_ttf/))
-- Extract the file to `C:\Libraries\SDL2_ttf` (the `SDL2_ttf` folder should contain `i686-w64-mingw32` folder)
-
 ## tinyxml2
 
 - Download tinyxml2 source code [here](https://github.com/leethomason/tinyxml2/archive/7.1.0.zip) (you can check for updates [here](https://github.com/leethomason/tinyxml2/releases))
@@ -86,10 +66,6 @@
 - Go through "Control Panel" - "System" - "Advanced Settings" - "Env. Variables", edit the "PATH"
 - Add these paths to the variable:
     - `C:\Libraries\glew\bin\Release\Win32`
-    - `C:\Libraries\SDL2\i686-w64-mingw32\bin`
-    - `C:\Libraries\SDL2_image\i686-w64-mingw32\bin`
-    - `C:\Libraries\SDL2_mixer\i686-w64-mingw32\bin`
-    - `C:\Libraries\SDL2_ttf\i686-w64-mingw32\bin`
 - You may need to restart `cmd.exe` or PowerShell to update the variable
 
 # Step 5: Running OpenMiner
@@ -107,7 +83,3 @@
 
 - Open a PowerShell in OpenMiner folder
 - Run `.\build\openminer.exe`
-
-# Troubleshooting
-
-- If you have issues with `libpng16-16.dll`, just copy the `.dll` files from `C:\Libraries\SDL2_image\i686-w64-mingw32\bin` to the root of the project
