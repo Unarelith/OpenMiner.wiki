@@ -24,7 +24,7 @@
 ## Download already prepared Libraries folder (recommended)
 
 - You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0) (this package is different from the one for Visual Studio 2017)
-- Extract it to `C:\Libraries` (the `Libraries` folder should contain `SDL2`, `glm`, etc...)
+- Extract it to `C:\Libraries` (the `Libraries` folder should contain `glew`, `glm`, etc...)
 
 ## tinyxml2
 
