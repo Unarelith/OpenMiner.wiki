@@ -1,3 +1,5 @@
+**NB:** This page is a **WORK IN PROGRESS**
+
 - [Client commands](#client-commands)
 	- [ClientConnect](#clientconnect)
 	- [ClientDisconnect](#clientdisconnect)
