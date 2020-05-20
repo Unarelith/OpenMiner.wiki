@@ -13,6 +13,10 @@
     - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
     - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
 - [Lua API](https://openminer.readthedocs.io/en/latest/)
+    - [Core API](https://openminer.readthedocs.io/en/latest/lua-api-core/)
+    - [Mod API](https://openminer.readthedocs.io/en/latest/lua-api-mod/)
+    - [GUI API](https://openminer.readthedocs.io/en/latest/lua-api-gui/)
+    - [C++ classes in Lua](https://openminer.readthedocs.io/en/latest/lua-api-cpp/)
 - [Network Protocol](https://github.com/Unarelith/OpenMiner/wiki/Network-Protocol)
 
 #### Other
