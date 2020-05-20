@@ -1,4 +1,4 @@
-**NB:** This page is a **WORK IN PROGRESS**
+**NB:** This page is a **work in progress**.
 
 - [Client commands](#client-commands)
 	- [ClientConnect](#clientconnect)
