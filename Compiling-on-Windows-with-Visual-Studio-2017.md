@@ -1,3 +1,5 @@
+## WARNING: This guide is outdated and doesn't work with current OpenMiner version. Please use [the MinGW guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
+
 # Step 1: Installation of required tools
 
 ## Git
