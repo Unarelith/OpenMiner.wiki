@@ -13,6 +13,11 @@
 ## MSYS2
 
 - Download and install MSYS2: https://msys2.org/
+- Add MinGW-w64 to the `PATH` environment variable
+    - Press Windows key and type "env", you should see something like "Edit environment variables", click on that
+    - On the popup, select "Environment variables..."
+    - Select "Path" and click "Edit..."
+    - Add the path to the variable, for example `C:\msys64\mingw32` (for a 64-bit source and a 32-bit target)
 
 # Step 2: OpenMiner compilation
 
