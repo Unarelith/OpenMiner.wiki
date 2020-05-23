@@ -1,4 +1,6 @@
-## WARNING: This guide is outdated and doesn't work with current OpenMiner version. Please use [the MinGW guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
+# Before you start
+
+- OpenMiner is not built with optimization flags when using MSVC. Use the [MinGW-w64 guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) if you want compiler optimization.
 
 # Step 1: Installation of required tools
 
@@ -12,13 +14,18 @@
 - Install CMake using the CMake Installer: https://cmake.org/download/
     - During CMake installation make sure to **add CMake to system PATH**
 
+## Visual Studio 2019
+
+- Install Visual Studio Community 2019: https://visualstudio.microsoft.com/en/downloads/
+- During installation check "C++ for desktop applications" and click "Install"
+
 # Step 2: OpenMiner compilation
 
 - Open a PowerShell or `cmd.exe`
 - Clone the repository using `git clone https://github.com/Unarelith/OpenMiner`
 - Go inside OpenMiner folder using `cd OpenMiner`
 - Run these commands:
-    - `cmake -B build -G "Visual Studio 15 2017" .`
+    - `cmake -B build -G "Visual Studio 16 2019" .`
     - `cmake --build build`
 
 # Step 3: Running OpenMiner
