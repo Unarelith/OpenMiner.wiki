@@ -1,4 +1,4 @@
-# Step 1: Git, CMake and MinGW-w64 installation
+# Step 1: Installation of required tools
 
 ## Git
 
@@ -19,56 +19,16 @@
     - The `bin` folder should contain `mingw32-make.exe`
     - Go through "Control Panel" - "System" - "Advanced Settings" - "Env. Variables", edit the "PATH" to add it
 
-# Step 2: Libraries installation
+# Step 2: OpenMiner compilation
 
-## Download already prepared Libraries folder (recommended)
-
-- You can go directly to step 3 by downloading [this file](https://www.dropbox.com/s/yikj1xeepzmdfad/Libraries.zip?dl=0) (this package is different from the one for Visual Studio 2017)
-- Extract it to `C:\Libraries` (the `Libraries` folder should contain `glew`, `glm`, etc...)
-
-## tinyxml2
-
-- Download tinyxml2 source code [here](https://github.com/leethomason/tinyxml2/archive/7.1.0.zip) (you can check for updates [here](https://github.com/leethomason/tinyxml2/releases))
-- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell (you'll need to run it as adminstrator)
-- Run these commands:
-    - `cmake . -G "MinGW Makefiles" -DBUILD_SHARED_LIBS:BOOL=OFF`
-    - `cmake --build .`
-    - `cmake --install . --prefix C:\Libraries\tinyxml2`
-
-## glm
-
-- Download glm package [here](https://github.com/g-truc/glm/releases/download/0.9.9.7/glm-0.9.9.7.zip) (you can check for updates [here](https://github.com/g-truc/glm/releases))
-- Extract the ZIP
-- Move the `glm` folder containing `glm.hpp` inside `C:\Libraries\glm\include\` (you should have `C:\Libraries\glm\include\glm\glm.hpp`)
-
-## glew
-
-- Download the latest glew package [here](https://sourceforge.net/projects/glew/files/latest/download)
-- Extract the file to `C:\Libraries\glew` (the `glew` folder should contain `bin`, `include` and `lib` folders)
-
-## Lua
-
-- Download Lua development libraries [here](https://jaist.dl.sourceforge.net/project/luabinaries/5.3.5/Windows%20Libraries/Static/lua-5.3.5_Win32_mingw6_lib.zip) (you can check for update [here](http://luabinaries.sourceforge.net/))
-- Extract the file to `C:\Libraries\lua`
-- Move `liblua53.a` into a new folder named `lib`
-- The folder `C:\Libraries\lua` should contain `include` and `lib` folders
-
-# Step 3: Compiling OpenMiner
-
-- Download the latest OpenMiner source code [here](https://codeload.github.com/Unarelith/OpenMiner/zip/master)
-- Extract the ZIP and go to the folder using `cmd.exe` or Windows Powershell
+- Open a PowerShell or `cmd.exe`
+- Clone the repository using `git clone https://github.com/Unarelith/OpenMiner`
+- Go inside OpenMiner folder using `cd OpenMiner`
 - Run these commands:
     - `cmake -B build -G "MinGW Makefiles" .`
     - `cmake --build build -j8`
 
-# Step 4: Setting PATH environment variable
-
-- Go through "Control Panel" - "System" - "Advanced Settings" - "Env. Variables", edit the "PATH"
-- Add these paths to the variable:
-    - `C:\Libraries\glew\bin\Release\Win32`
-- You may need to restart `cmd.exe` or PowerShell to update the variable
-
-# Step 5: Running OpenMiner
+# Step 3: Running OpenMiner
 
 ## Using File Explorer
 
@@ -83,3 +43,8 @@
 
 - Open a PowerShell in OpenMiner folder
 - Run `.\build\openminer.exe`
+
+# Troubleshooting
+
+- If you have issues with missing DLLs, they may be in `build` folder, try to move them next to `openminer.exe`
+    - Please [open an issue](https://github.com/Unarelith/OpenMiner/issues/new) if you encounter this kind of problem
