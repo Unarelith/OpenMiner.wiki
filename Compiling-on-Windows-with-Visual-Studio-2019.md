@@ -1,6 +1,7 @@
 # Before you start
 
-- OpenMiner is not built with optimization flags when using MSVC. Use the [MinGW-w64 guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) if you want compiler optimization.
+- **IMPORTANT:** This guide is outdated and probably won't work for you. Use the [MinGW-w64 guide](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64) instead.
+- **Note:** OpenMiner is not built with optimization flags when using MSVC.
 
 # Step 1: Installation of required tools
 
