@@ -10,14 +10,9 @@
 - Install CMake using the CMake Installer: https://cmake.org/download/
     - During CMake installation make sure to **add CMake to system PATH**
 
-## MinGW-w64
+## MSYS2
 
-- Download MinGW-w64 installer [here](https://jaist.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe)
-- Save the path where you install the program, and install it
-- Add this path to your `PATH` environment variable
-    - For example: `C:\Program Files (x86)\mingw-w64\i686-8.1.0-posix-dwarf-rt_v6-rev0\mingw32\bin`
-    - The `bin` folder should contain `mingw32-make.exe`
-    - Go through "Control Panel" - "System" - "Advanced Settings" - "Env. Variables", edit the "PATH" to add it
+- Download and install MSYS2: https://msys2.org/
 
 # Step 2: OpenMiner compilation
 
