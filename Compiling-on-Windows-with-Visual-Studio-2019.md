@@ -34,7 +34,7 @@
 ## Using Visual Studio
 
 - Open `build/openminer.sln` with Visual Studio
-- Right click on `openminer` project, then Properties → Debugging → Working Directory → Set to ..\..\..
+- Right click on `openminer` project, then Properties → Debugging → Working Directory → Set to ..\\..\\..
 - Go to solution properties → Common Properties → Startup Project and select Multiple startup projects
 - Select Start for `openminer`
 - Reorder the list so that `openminer` is the first one
