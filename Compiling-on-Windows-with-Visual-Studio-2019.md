@@ -31,6 +31,15 @@
 
 # Step 3: Running OpenMiner
 
+## Using Visual Studio
+
+- Open `build/openminer.sln` with Visual Studio
+- Right click on `openminer` project, then Properties → Debugging → Working Directory → Set to ..\..\..
+- Go to solution properties → Common Properties → Startup Project and select Multiple startup projects
+- Select Start for `openminer`
+- Reorder the list so that `openminer` is the first one
+- Run the solution
+
 ## Using File Explorer
 
 - Copy `build\openminer.exe` to the root of the project and run it
