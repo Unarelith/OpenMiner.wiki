@@ -38,12 +38,12 @@
 ## Using cmd.exe
 
 - Open a `cmd.exe` in OpenMiner folder
-- Run `build\openminer.exe`
+- Run `build\Debug\openminer.exe`
 
 ## Using PowerShell
 
 - Open a PowerShell in OpenMiner folder
-- Run `.\build\openminer.exe`
+- Run `.\build\Debug\openminer.exe`
 
 # Troubleshooting
 
