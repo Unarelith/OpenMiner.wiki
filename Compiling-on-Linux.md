@@ -4,7 +4,7 @@
 
 - `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
 - `sudo apt-get update`
-- `sudo apt-get install -y libopenal-dev libjpeg-dev libudev-dev libxrandr-dev libfreetype6-dev libvorbis-dev libflac-dev libgl1-mesa-dev libegl1-mesa-dev libgles2-mesa-dev libxi-dev g++-8 cmake git`
+- `sudo apt-get install libopenal-dev libjpeg-dev libudev-dev libxrandr-dev libfreetype6-dev libvorbis-dev libflac-dev libgl1-mesa-dev libegl1-mesa-dev libgles2-mesa-dev libxi-dev g++-8 cmake git`
 
 ## ArchLinux
 
