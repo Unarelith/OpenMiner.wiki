@@ -2,6 +2,8 @@ Welcome to the OpenMiner wiki!
 
 # Compilation
 
+- [Linux](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Linux)
+
 ## Windows
 
 - [Compiling on Windows with MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64)
