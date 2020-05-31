@@ -12,11 +12,25 @@
 
 # Step 2: Compilation
 
+### Recent CMake version
+
 ```
 git clone https://github.com/Unarelith/OpenMiner && \
 cd OpenMiner && \
 cmake -B build . && \
 cmake --build build -j8
+```
+
+### Old CMake version
+
+```
+git clone https://github.com/Unarelith/OpenMiner && \
+cd OpenMiner && \
+mkdir build && \
+cd build && \
+cmake .. && \
+make -j8 && \
+cd ..
 ```
 
 # Step 3: Running OpenMiner
