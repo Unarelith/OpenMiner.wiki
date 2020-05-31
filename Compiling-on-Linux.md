@@ -10,6 +10,13 @@
 
 - `sudo pacman -Sy --needed openal libjpeg-turbo libxrandr freetype2 libvorbis flac mesa libxi gcc cmake git`
 
+## Other distributions
+
+- Please open an issue if you use any other distrib to tell us what to write here.
+- The **most important requirement** in any distrib is a recent compiler. Supported ones are:
+    - GCC >= 7.0
+    - Clang >= 5.0
+
 # Step 2: Compilation
 
 ### Recent CMake version
