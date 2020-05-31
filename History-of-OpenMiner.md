@@ -54,7 +54,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2018-06-24_a77da9a4.png)
 
-## OpenMiner is born
+## OpenMiner was born
 
 - **Date:** 2018/12/20
 - **Commit:** [a1e6ef40](https://github.com/Unarelith/OpenMiner/tree/a1e6ef40e1bb19bd52bb73e80aa00eec89ec72fa)
