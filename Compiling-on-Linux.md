@@ -1,0 +1,25 @@
+# Step 1: Dependencies
+
+## Debian/Ubuntu
+
+- `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
+- `sudo apt-get update`
+- `sudo apt-get install -y libopenal-dev libjpeg-dev libudev-dev libxrandr-dev libfreetype6-dev libvorbis-dev libflac-dev libgl1-mesa-dev libegl1-mesa-dev libgles2-mesa-dev libxi-dev g++-8 cmake`
+
+## ArchLinux
+
+- `sudo pacman -Sy openal libjpeg-turbo libxrandr freetype2 libvorbis flac mesa libxi gcc cmake`
+
+# Step 2: Compilation
+
+```
+git clone https://github.com/Unarelith/OpenMiner && \
+cd OpenMiner && \
+cmake -B build . && \
+cmake --build build -j8
+```
+
+# Step 3: Running OpenMiner
+
+- Run `./build/openminer`
+- If you want a server run `./build/openminer_server`
