@@ -5,7 +5,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/Unarelith/OpenMiner/images/history/2013-02-13_1eceb70e.png)
 
-## Added ability to add/remove blocks
+## Added ability to place/remove blocks
 
 - **Date:** 2013/02/26
 - **Commit:** [b3e1f03d](https://github.com/Unarelith/OpenMiner/tree/b3e1f03df184baf7514c3b72bb6543badc5c4950)
