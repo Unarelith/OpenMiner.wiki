@@ -16,6 +16,7 @@
 - The **most important requirement** in any distrib is a recent compiler. Supported ones are:
     - GCC >= 7.0
     - Clang >= 5.0
+- You also need a **recent version of CMake, at least 3.12.4**
 
 # Step 2: Compilation
 
