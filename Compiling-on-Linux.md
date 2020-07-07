@@ -26,7 +26,7 @@
 git clone https://github.com/Unarelith/OpenMiner && \
 cd OpenMiner && \
 cmake -B build . && \
-cmake --build build -j8
+cmake --build build -j$(nproc)
 ```
 
 ### Old CMake version
@@ -37,7 +37,7 @@ cd OpenMiner && \
 mkdir build && \
 cd build && \
 cmake .. && \
-make -j8 && \
+make -j$(nproc) && \
 cd ..
 ```
 
