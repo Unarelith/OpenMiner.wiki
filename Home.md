@@ -13,6 +13,7 @@ Welcome to the OpenMiner wiki!
 
 - [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
     - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
+    - [Roadmap](https://github.com/Unarelith/OpenMiner/wiki/Roadmap)
     - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
 - [Lua API](https://openminer.readthedocs.io/en/latest/)
     - [Core API](https://openminer.readthedocs.io/en/latest/lua-api-core/)
