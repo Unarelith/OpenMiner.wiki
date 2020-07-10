@@ -9,5 +9,9 @@
 - [ ] All the improvements @KdotJPG planned on worldgen and its API
 - [ ] Basic mobs
 - [ ] Mesh support
+- [ ] Particle system
 - [ ] Lots of Lua API features
+    - [x] Block param ([#139](https://github.com/Unarelith/OpenMiner/issues/139))
     - [x] Block states ([#138](https://github.com/Unarelith/OpenMiner/issues/138))
+    - [ ] Block placement constraints ([#137](https://github.com/Unarelith/OpenMiner/issues/137))
+- [ ] Superchunks ([#136](https://github.com/Unarelith/OpenMiner/issues/136))
