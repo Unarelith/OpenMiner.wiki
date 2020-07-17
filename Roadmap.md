@@ -1,12 +1,12 @@
 # Roadmap for 1.0.0
 
-- [ ] Clouds ([#52](https://github.com/Unarelith/OpenMiner/pull/52) abandoned)
+- [ ] Clouds ([#156](https://github.com/Unarelith/OpenMiner/issues/156))
 - [x] Skybox
     - [x] Day/night cycle ([#73](https://github.com/Unarelith/OpenMiner/issues/73), [#154](https://github.com/Unarelith/OpenMiner/pull/154))
     - [ ] Sky Lua API ([#76](https://github.com/Unarelith/OpenMiner/issues/76))
 - [ ] Better collisions
-- [ ] Multithreaded worldgen
-- [ ] All the improvements @KdotJPG planned on worldgen and its API
+- [ ] Multithreaded worldgen ([#88](https://github.com/Unarelith/OpenMiner/pull/88))
+- [ ] All the improvements @KdotJPG planned on worldgen and its API ([#149](https://github.com/Unarelith/OpenMiner/issues/149))
 - [ ] Basic mobs
 - [ ] Mesh support
 - [ ] Particle system ([#155](https://github.com/Unarelith/OpenMiner/issues/155))
