@@ -34,6 +34,7 @@
 
 ## Using File Explorer
 
+- Copy all the `.dll` files from `build` folder to the root of the project
 - Copy `build\openminer.exe` to the root of the project and run it
 
 ## Using cmd.exe
