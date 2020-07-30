@@ -15,6 +15,7 @@
 
 - [Getting Started](https://github.com/Unarelith/OpenMiner/wiki/Getting-Started)
     - [Contributing](https://github.com/Unarelith/OpenMiner/blob/master/CONTRIBUTING.md)
+    - [How to use git](https://github.com/Unarelith/OpenMiner/wiki/How-to-use-git)
     - [Roadmap](https://github.com/Unarelith/OpenMiner/wiki/Roadmap)
     - [Coding Style](https://github.com/Unarelith/OpenMiner/wiki/Coding-Style)
 - [Lua API](https://openminer.readthedocs.io/en/latest/)
