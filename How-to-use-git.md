@@ -70,6 +70,7 @@ Examples:
 git remote -v
 git remote add origin git@github.com:Unarelith/OpenMiner
 git remote set-url origin https://github.com/Unarelith/GameKit
+git remote set-url --push origin https://github.com/Unarelith/GameKit
 git remote remove origin
 ```
 
@@ -83,7 +84,11 @@ https://<server>/<user>/<repo> # uses HTTPS
 git@<server>:<user>/<repo>     # uses SSH
 ```
 
-The third one is similar: `git remote set-url <remote> <url>`, and the fourth one too: `git remote remove <remote>`.
+The third one is similar: `git remote set-url <remote> <url>`.
+
+You can use `--push` to only change push URL (fetch URL will still be the same as before). This allows fetching using HTTP and pushing using SSH for example.
+
+And the fourth one is very basic: `git remote remove <remote>`.
 
 # Setup SSH
 
