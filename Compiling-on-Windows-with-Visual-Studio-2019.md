@@ -27,7 +27,7 @@
 - Go inside OpenMiner folder using `cd OpenMiner`
 - Run these commands:
     - `cmake -B build -G "Visual Studio 16 2019" .`
-    - `cmake --build build`
+    - `cmake --build build` (you can continue reading instead of running this command if you want to compile using Visual Studio GUI)
 
 # Step 3: Running OpenMiner
 
