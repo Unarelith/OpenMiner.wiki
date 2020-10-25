@@ -18,7 +18,7 @@
     - Press Windows key and type "env", you should see something like "Edit environment variables", click on that
     - On the popup, select "Environment variables..."
     - Select "Path" and click "Edit..."
-    - Add the path to the variable, for example `C:\msys64\mingw64`
+    - Add the path to the variable, for example `C:\msys64\mingw32\bin`
     - Make sure this line is the first one
 
 # Step 2: OpenMiner compilation
