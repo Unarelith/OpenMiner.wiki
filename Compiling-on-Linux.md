@@ -8,7 +8,7 @@
 
 ## ArchLinux
 
-- `sudo pacman -Sy --needed openal libjpeg-turbo libxrandr freetype2 libvorbis flac mesa libxi gcc cmake git`
+- `sudo pacman -Syu --needed openal libjpeg-turbo libxrandr freetype2 libvorbis flac mesa libxi gcc cmake git`
 
 ## Other distributions
 
