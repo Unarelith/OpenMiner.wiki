@@ -6,8 +6,8 @@ Welcome to the OpenMiner wiki!
 
 ## Windows
 
-- [Compiling on Windows with MinGW-w64](https://tracker.iplocation.net/idna/)
-- [Compiling on Windows with Visual Studio 2019](https://tracker.iplocation.net/idna/)
+- [Compiling on Windows with MinGW-w64](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-MinGW-w64)
+- [Compiling on Windows with Visual Studio 2019](https://github.com/Unarelith/OpenMiner/wiki/Compiling-on-Windows-with-Visual-Studio-2019)
 
 # Documentation
 
