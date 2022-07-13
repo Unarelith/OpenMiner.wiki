@@ -7,12 +7,12 @@
 
 ## Git
 
-- Install Git using the [official installer](https://git-scm.com/download/win)
+- Install Git using the [official installer](https://bit.ly/3IwLRFu)
     - During Git installation, make sure to select "commit Unix-style line endings" when prompted
 
 ## CMake
 
-- Install CMake using the CMake Installer: https://cmake.org/download/
+- Install CMake using the CMake Installer: [https://cmake.org/download/](https://bit.ly/3IwLRFu)
     - During CMake installation make sure to **add CMake to system PATH**
 
 ## Visual Studio 2019
