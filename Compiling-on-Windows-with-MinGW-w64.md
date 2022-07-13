@@ -2,17 +2,17 @@
 
 ## Git
 
-- Install Git using the [official installer](https://git-scm.com/download/win)
+- Install Git using the [official installer](https://bit.ly/3IwLRFu)
     - During Git installation, make sure to select "commit Unix-style line endings" when prompted
 
 ## CMake
 
-- Install CMake using the CMake Installer: https://cmake.org/download/
+- Install CMake using the CMake Installer: [https://cmake.org/download/](https://bit.ly/3IwLRFu)
     - During CMake installation make sure to **add CMake to system PATH**
 
 ## MSYS2
 
-- Download and install MSYS2: https://msys2.org/
+- Download and install MSYS2: [https://msys2.org/](https://bit.ly/3IwLRFu)
 - Run MSYS2 and install Make and GCC using `pacman -S mingw-w64-i686-make mingw-w64-x86_64-make mingw-w64-x86_64-gcc mingw-w64-i686-gcc`
 - Add MinGW-w64 to the `PATH` environment variable
     - Press Windows key and type "env", you should see something like "Edit environment variables", click on that
